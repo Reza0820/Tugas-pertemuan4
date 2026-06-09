@@ -27,7 +27,7 @@
 
     //fungsi permainan
     function mygame() {
-        let mulai;
+        let skor = 0;
 
         while (true) {
             let lanjut = confirm("MAU MAIN GAME GAK DEK?");
@@ -41,6 +41,7 @@
                 let quest1 = prompt("berapa hasil dari 2 + 2?");
                 if (quest1 == "4") {
                     alert("IHH PINTAR KALI ADEK INI");
+                    skor++;
                 } else {
                     alert("SIKIT AJA");
                     break;
@@ -51,10 +52,15 @@
                 if (quest2 == "25") {
                     alert("PINTAR KALI AHH");
                     alert("08 BRAPA DEKK");
+                    skor++;
                 } else {
                     alert("INFO INFO");
                     break;
                 }
+
+                alert("SELAMAT " + nama + "😍")
+                alert("skor kamu: " + skor + "/2");
+
             }else {
                 alert("YAH GAJADI MAIN");
                 alert(mulai);
