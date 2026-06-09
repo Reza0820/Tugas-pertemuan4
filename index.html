@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>belajar java script</h1>
+    <script>   
+        // let a = 10;
+        // console.log(a);
+        // a = 12;
+        // console.log(a);
+       
+
+        // let nama = prompt("masukan nama anda");
+        // alert("hai " + nama);
+
+        // let b = confirm();
+        // console.log(b);
+       
+        // a = 20
+        // b = 30
+        // alert(a + b);
+
+
+    //fungsi permainan
+    function mygame() {
+        let mulai;
+
+        while (true) {
+            let lanjut = confirm("MAU MAIN GAME GAK DEK?");
+
+            if (lanjut ==true) {
+
+                let nama = prompt("SIAPA NAMAMU DEK?"); 
+                    alert("hai " + nama);
+                    alert("kamu harus menjawab pertanyaan ini dengan benar untuk bisa lanjut ke pertanyaan selanjutnya");
+
+                let quest1 = prompt("berapa hasil dari 2 + 2?");
+                if (quest1 == "4") {
+                    alert("IHH PINTAR KALI ADEK INI");
+                } else {
+                    alert("SIKIT AJA");
+                    break;
+                }
+
+
+                let quest2 = prompt("berapa hasil dari 5 x 5?");
+                if (quest2 == "25") {
+                    alert("PINTAR KALI AHH");
+                    alert("08 BRAPA DEKK");
+                } else {
+                    alert("INFO INFO");
+                    break;
+                }
+            }else {
+                alert("YAH GAJADI MAIN");
+                alert(mulai);
+                break;
+            }
+        }
+    }   
+
+
+
+    </script>
+
+    <button onclick="mygame()">GAME BAGUS LAH POKOKNYA</button>
+</body>
+</html>
